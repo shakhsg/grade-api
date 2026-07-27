@@ -1,5 +1,10 @@
 # Student Grade Management REST API
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://python.org)
+[![Flask](https://img.shields.io/badge/Flask-3.0%2B-000000?logo=flask)](https://flask.palletsprojects.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![CI](https://github.com/shakhsg/grade-api/actions/workflows/ci.yml/badge.svg)](https://github.com/shakhsg/grade-api/actions)
+
 A RESTful API built with Python and Flask for managing students, courses, and grades. Supports full CRUD operations with input validation and structured JSON responses.
 
 **Author:** Shukhrat Mirzaev  
