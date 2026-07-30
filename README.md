@@ -7,10 +7,7 @@
 
 A RESTful API built with Python and Flask for managing students, courses, and grades. Supports full CRUD operations with input validation and structured JSON responses.
 
-**Author:** Shukhrat Mirzaev  
-**Language:** Python 3  
-**Framework:** Flask  
-**Skills:** REST API · Flask · JSON · OOP · Input Validation · Error Handling
+**Author:** Shukhrat Mirzaev | **Skills:** REST API · Flask · JSON · OOP · Input Validation · Error Handling
 
 ---
 
@@ -28,14 +25,9 @@ A RESTful API built with Python and Flask for managing students, courses, and gr
 ## Installation
 
 ```bash
-# Clone the repository
-git clone https://github.com/yourusername/grade-api.git
+git clone https://github.com/shakhsg/grade-api.git
 cd grade-api
-
-# Install dependencies
 pip install -r requirements.txt
-
-# Run the server
 python3 app.py
 ```
 
@@ -81,29 +73,23 @@ Server runs at: `http://localhost:5000`
 
 ## Example Usage
 
-### Create a student
 ```bash
+# Create a student
 curl -X POST http://localhost:5000/api/students \
   -H "Content-Type: application/json" \
   -d '{"name": "Shukhrat Mirzaev", "email": "shukhrat@email.com"}'
-```
 
-### Create a course
-```bash
+# Create a course
 curl -X POST http://localhost:5000/api/courses \
   -H "Content-Type: application/json" \
   -d '{"name": "Python Programming", "code": "CS101"}'
-```
 
-### Assign a grade
-```bash
+# Assign a grade
 curl -X POST http://localhost:5000/api/grades \
   -H "Content-Type: application/json" \
   -d '{"student_id": 1, "course_id": 1, "score": 92}'
-```
 
-### Get student average
-```bash
+# Get student average
 curl http://localhost:5000/api/students/1/average
 ```
 
@@ -120,7 +106,8 @@ All responses follow this structure:
 }
 ```
 
-Error responses:
+Errors:
+
 ```json
 {
   "success": false,
